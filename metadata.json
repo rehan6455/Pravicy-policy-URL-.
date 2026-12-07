@@ -1,6 +1,0 @@
-{
-  "name": "FitnessApp",
-  "description": "FitnessXstreng — Interactive 3D animated fitness workouts, 20s and 60s guided timers, difficulty levels, and workout statistics with a clean culturally inspired Namaste India aesthetic.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
